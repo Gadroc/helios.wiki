@@ -1,5 +1,5 @@
 ## Compund Conversion Formula
-`((value.DoubleValue * fromUnit.DistanceUnit.ConversionFactor) / toUnit.DistanceUnit.ConversionFactor) / (fromUnit.TimeUnit.ConversionFactor / toUnit.TimeUnit.ConversionFactor)`
+`((value * fromBaseUnit.ConversionFactor) / toBaseUnit.ConversionFactor) / (fromPerUnit.ConversionFactor / toPerUnit.ConversionFactor)`
 
 ## Simple Conversion Formula
-`(value.DoubleValue * fromUnit.ConversionFactor) / toUnit.ConversionFactor`
+`(value * fromUnit.ConversionFactor) / toUnit.ConversionFactor`
