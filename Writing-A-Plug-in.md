@@ -17,7 +17,7 @@ They must have the following references in place. (Note they can have more as ne
 5. Helios
 
 # Create Your Plug-in Class(es)
-Your assembly can contain one or more plug-ins.  For each plug-in you will create a Plugin class which implements the ```IPlugIn``` interface.
+Your assembly can contain one or more plug-ins.  For each plug-in you will create a Plugin class which implements the ```IPlugIn``` interface.  You will then need to decorate that class so MEF will find it and import it into the Helios runtime.
 
 ```c#
     [Export(typeof(IPlugIn))]
@@ -28,3 +28,6 @@ Your assembly can contain one or more plug-ins.  For each plug-in you will creat
     {
     }
 ```
+
+# Deploy Plug-in
+Plugins should be deployed along with any dependancies into the PlugIns subdirectory of the Helios install.  This is the only directory which is searched for plugins.
